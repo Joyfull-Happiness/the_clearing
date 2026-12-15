@@ -1,1 +1,7 @@
 .claude/
+client/audio/
+client/images/
+server/
+dev/
+.nojekyll
+README.md
